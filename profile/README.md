@@ -16,6 +16,16 @@
 
 > **Mission:** Make the cloud _ready_, _accessible_, and _actionable_, helping teams move from concept to reality.
 
+## Organizations and initiatives
+
+Explore the connected Cloud2BR initiatives:
+
+| Organization | Focus | Explore |
+| --- | --- | --- |
+| <img src="https://github.com/Cloud2BR-MSFTLearningHub.png?size=80" width="28" height="28" alt=""> **[Cloud2BR Microsoft Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)** | Microsoft labs, guides, and examples | [Catalog](https://cloud2br-msftlearninghub.github.io/org-catalog/) |
+| <img src="https://github.com/Cloud2BR.png?size=80" width="28" height="28" alt=""> **[Cloud2BR](https://github.com/Cloud2BR)** | Cloud consulting and enablement | [OSS hub](https://cloud2br.github.io/oss-hub/) |
+| <img src="https://github.com/Cloud2BR-TEC.png?size=80" width="28" height="28" alt=""> **[Cloud2BR-TEC](https://github.com/Cloud2BR-TEC)** | Technology education and practice | [Education](https://cloud2br-tec.github.io/tec-hub/) |
+
 ## How we work
 
 ```mermaid
@@ -30,13 +40,13 @@ flowchart LR
 
 ## What you'll find here
 
-| Category | Description |
-|---|---|
-| **Starter kits and templates** | Reusable code and reference architectures for proof-of-concepts |
-| **Sandbox projects** | Experimental environments for testing and learning |
-| **Tech talks and webinars** | Materials, demos, and examples from events |
-| **Guides and documentation** | Practical resources for workshops and hands-on learning |
-| **Utilities and tools** | Scripts and helpers to accelerate cloud adoption |
+| Category | What you will find | Start exploring |
+| --- | --- | --- |
+| **Starter kits and templates** | Reusable examples and infrastructure templates for practical projects. | [Bicep for Everyone](https://github.com/Cloud2BR-MSFTLearningHub/Bicep-For-Everyone) |
+| **Sandbox projects** | Experimental projects for testing ideas in an approved environment. | [AI agent infrastructure blueprint](https://github.com/Cloud2BR-MSFTLearningHub/AI-Agent-Infra-Blueprint) |
+| **Tech talks and workshops** | Demos, scenarios, and materials for technical learning. | [Demos and scenarios](https://github.com/Cloud2BR-MSFTLearningHub/DemosScenarios-TechTalks) |
+| **Guides and documentation** | Practical learning resources for cloud concepts and hands-on projects. | [Microsoft learning catalog](https://cloud2br-msftlearninghub.github.io/org-catalog/) |
+| **Utilities and tools** | Open-source tools and examples for cloud and developer workflows. | [Devopster](https://github.com/Cloud2BR/devopster) |
 
 ## Endorsements and certifications
 
@@ -60,14 +70,6 @@ flowchart LR
 - <a href="https://github.com/Cloud2BR-MSFTLearningHub/GH-900StudyGuide" target="_blank" rel="noopener noreferrer">GH-900: GitHub Foundations</a>
 
 </details>
-
-## Related organizations
-
-| Organization | Purpose |
-|---|---|
-| <a href="https://github.com/Cloud2BR" target="_blank" rel="noopener noreferrer"><strong>Cloud2BR</strong></a> | Consulting and enablement hub |
-| <a href="https://github.com/Cloud2BR-TEC" target="_blank" rel="noopener noreferrer"><strong>Cloud2BR TEC Hub</strong></a> | Technology Education Center |
-| <a href="https://github.com/Cloud2BR-MSFTLearningHub" target="_blank" rel="noopener noreferrer"><strong>Cloud2BR MSFT Learning Hub</strong></a> | Open-source Microsoft Cloud Sandbox |
 
 ## Get involved
 
